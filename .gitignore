@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# Python cache/env
+__pycache__/
+.venv/
+.cache/
+.mpl-cache/
+
+# Large generated training artifacts
+data/processed/model_selection/train_predictions_best_model.csv
+
+# Optional: keep model artifacts local if they grow quickly
+# data/processed/model_selection/*.keras
+# data/processed/model_selection/*.joblib

@@ -1,0 +1,15 @@
+pandas
+numpy
+requests
+matplotlib
+seaborn
+scipy
+scikit-learn
+statsmodels
+lightgbm
+xgboost
+arch
+shap
+tensorflow
+urllib3<2.0
+plotly
